@@ -1,0 +1,6 @@
+# Main.java
+_tl;dr: don't touch this or edit anything inside it, ever_
+
+All FRC robots running Java this year run their robot program out of what is called Gradle. Gradle, in short, is a method by which the computer bundles up the robot code. Gradle serves the purpose of automating and unifying the running of complex Java builds like the robot program. You may not think this is necessary for very rudimentary robot programs, but you have to remember that there are a lot of robot processes running in the background with the code you wrote: for example, the FMS interacting with the robot and telling it when to run autonomous and teleoperated routines.
+
+You're going to see **Main.java** a lot in Java programming. When you have a Java build, the computing device will look for any Java file named Main.java and run that first. As such, this is the first file that the robot will run when it boots up. All this file does is create the robot object that's contained in the Robot.java file. You'll never have any reason to edit this file... so don't.
